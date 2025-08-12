@@ -335,6 +335,49 @@ body {
     color: var(--danger);
 }
 
+/* Notice Section */
+.notice-container {
+    margin-bottom: var(--spacing-lg);
+}
+
+.notice-card {
+    background: var(--bg-secondary);
+    border-radius: var(--radius);
+    padding: var(--spacing-lg);
+    border: 2px solid var(--border-color);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+}
+
+.warning-notice {
+    border-color: var(--warning);
+    background: rgba(243, 156, 18, 0.05);
+}
+
+.notice-icon {
+    color: var(--warning);
+    font-size: 1.5rem;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.notice-content h3 {
+    color: var(--warning);
+    margin-bottom: var(--spacing-xs);
+    font-size: 1.2rem;
+}
+
+.notice-content p {
+    color: var(--text-primary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.notice-content strong {
+    color: var(--warning);
+}
+
 /* Info Section */
 .info-container {
     background: var(--bg-secondary);
